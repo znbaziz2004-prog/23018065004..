@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background:#eeeeee;
+    font-family:Arial, sans-serif;
+
+}
+
+
+.resume{
+
+    width:850px;
+    margin:30px auto;
+    background:white;
+    display:flex;
+    min-height:1100px;
+
+}
+
+
+
+/* LEFT */
+
+.left{
+
+    width:32%;
+    background:#17202a;
+    color:white;
+    padding:30px 25px;
+
+}
+
+
+.logo{
+
+    width:130px;
+    height:120px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto 30px;
+    background:rgba(255, 255, 255, 0.297);
+    padding:10px;
+
+}
+
+
+
+.left h2{
+
+    font-size:18px;
+    letter-spacing:2px;
+    border-bottom:1px solid white;
+    padding-bottom:8px;
+    margin-bottom:15px;
+
+}
+
+
+.left p{
+
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:15px;
+
+}
+
+
+.section{
+
+    margin-top:35px;
+
+}
+
+
+
+
+
+/* RIGHT */
+
+
+.right{
+
+    width:68%;
+    color:#333;
+
+}
+
+
+header{
+
+    background:#243b55;
+    color:white;
+    padding:45px 35px;
+
+}
+
+
+header h1{
+
+    font-size:38px;
+    letter-spacing:2px;
+
+}
+
+
+header h3{
+
+    margin-top:10px;
+    font-size:20px;
+    font-weight:normal;
+
+}
+
+
+
+.content{
+
+    padding:35px;
+
+}
+
+
+
+.content h2{
+
+    color:#243b55;
+    font-size:20px;
+    border-bottom:2px solid #243b55;
+    padding-bottom:5px;
+    margin:25px 0 15px;
+
+}
+
+
+.content p{
+
+    font-size:14px;
+    line-height:1.6;
+
+}
+
+
+.content h3{
+
+    color:#222;
+    margin-top:15px;
+
+}
+
+
+.date{
+
+    color:#555;
+    font-style:italic;
+
+}
+
+
+.edu{
+
+    margin-bottom:20px;
+
+}
